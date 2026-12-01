@@ -115,6 +115,17 @@ Untuk kamu yang belajar supaya bisa menikmati anime, manga, novel, atau ngobrol 
     </div>
   </div>
 
+  <div class="ps-card">
+    <div>
+      <h4>Philia Tenka 天下 · JPDB 30k</h4>
+      <p class="ps-card-meta"><strong>Philia Space</strong> · Aktif · dirilis 28 Nov 2026</p>
+      <p>22.316 kosakata yang paling sering muncul di anime, drama, novel, dan VN, diurutkan menurut frekuensi JPDB. Ada 19.459 klip anime dan 88.770 kalimat beraudio. Depan kartu berisi kanji dan kalimat asli tanpa furigana, jadi cocok untuk latihan membaca. Ukuran unduhan 2,46 GB, dan ada sebagian kecil kosakata dewasa dari sumber novel dan VN.</p>
+      <ul class="ps-card-links">
+        <li><a href="https://discord.com/channels/1370274344571240552/1576077675196583936">Buka di Discord</a></li>
+      </ul>
+    </div>
+  </div>
+
 </div>
 
 Dek lain: [JLPT All-in-One](https://discord.com/channels/1370274344571240552/1528265707140419624) dan [Kana, Kanji, Radicals Writing Practice](https://discord.com/channels/1370274344571240552/1522169293138038835) dari Soria Moria, [Deck Mina No Nihongo BAB 1-50](https://ankiweb.net/shared/info/67090940) dari Yaaacha.
@@ -420,6 +431,7 @@ Pembaruan dan perbaikan dek dalam enam bulan terakhir, masing-masing dengan taut
     <div>
       <h3>astraJLPT</h3>
       <p>Latihan JLPT di browser. Kerjakan paper JLPT, kosakata, dan tata bahasa, lalu coba ujian dengan soal acak dari bank soal, lengkap dengan listening, timer, dan skor. Ada juga flashcard dari dek Anki, ulangan soal yang pernah salah, dan papan peringkat.</p>
+      <p>Masih versi beta, jadi mungkin ada bug atau soal yang tampil aneh. Laporkan di <a href="../join/">Discord</a>. Login pakai akun Discord supaya progresmu tersimpan dan bisa dilanjutkan di HP atau laptop. Reader dan paper JLPT-nya berasal dari <a href="https://astrajlpt.github.io/astraJLPT-Editorial/">astraJLPT Editorial</a>.</p>
       <ul class="ps-card-links">
         <li><a href="https://astra.philiaspace.my.id/">Mulai latihan JLPT</a></li>
       </ul>
