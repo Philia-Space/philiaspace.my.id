@@ -1,9 +1,11 @@
 ---
-description: "Dukung Philia Space lewat Trakteer kalau situs dan komunitasnya membantu belajarmu."
+description: "Dukung Philia Space lewat Saweria kalau situs dan komunitasnya membantu belajarmu."
 ---
 
 # Donate
 
-Kamu bisa dukung Philiaspace di Trakteer jika kamu merasa situs dan komunitas Philia Space membantu perjalanan belajar Bahasa Jepang kamu.
+Kamu bisa dukung Philiaspace di Saweria jika kamu merasa situs dan komunitas Philia Space membantu perjalanan belajar Bahasa Jepang kamu.
 
-[Trakteer Philia Space](https://trakteer.id/philiaanimelist/tip)
+[Saweria Philia Space](https://saweria.co/philiaspace)
+
+Setiap dukungan **100% dipakai untuk pengembangan komunitas Philia Space**.

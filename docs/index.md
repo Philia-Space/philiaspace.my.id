@@ -173,7 +173,7 @@ hide:
 </section>
 
 <aside class="pl-donate">
-  <p><strong>Situs ini jalan dari donasi.</strong> Domainnya dibayar dari kantong pengelola. Kalau panduannya kepake, traktir kopi lewat Trakteer.</p>
+  <p><strong>Situs ini jalan dari donasi.</strong> Domainnya dibayar dari kantong pengelola. Kalau panduannya kepake, traktir kopi lewat Saweria.</p>
   <a href="donate/" class="pl-arrow">Dukung Philia Space</a>
 </aside>
 
