@@ -29,6 +29,7 @@ hide:
 
 - Penambahan
        - [astraJLPT](https://astra.philiaspace.my.id/), situs latihan dan ujian JLPT buatan komunitas, ditambahkan ke [Proyek Komunitas](proyek.md)
+       - Dek Philia Tenka 天下 · JPDB 30k, berisi 22.316 kosakata urut frekuensi dengan klip anime, ditambahkan ke Rute 1 di [Proyek Komunitas](proyek.md)
 - Pembaruan
        - Tautan donasi di [Donate](donate.md), [Panduan](panduan.md), dan beranda sekarang mengarah ke [Saweria](https://saweria.co/philiaspace), menggantikan Trakteer
 
