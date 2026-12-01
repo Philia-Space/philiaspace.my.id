@@ -418,6 +418,16 @@ Pembaruan dan perbaikan dek dalam enam bulan terakhir, masing-masing dengan taut
 
   <div class="ps-card">
     <div>
+      <h3>astraJLPT</h3>
+      <p>Latihan JLPT di browser. Kerjakan paper JLPT, kosakata, dan tata bahasa, lalu coba ujian dengan soal acak dari bank soal, lengkap dengan listening, timer, dan skor. Ada juga flashcard dari dek Anki, ulangan soal yang pernah salah, dan papan peringkat.</p>
+      <ul class="ps-card-links">
+        <li><a href="https://astra.philiaspace.my.id/">Mulai latihan JLPT</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ps-card">
+    <div>
       <h3>Philia Bunrei</h3>
       <p>Kamus contoh kalimat. Ketik kosakata atau bunpou (misal 勉強, 食べる, のは) dan lihat pemakaiannya dalam kalimat asli.</p>
       <ul class="ps-card-links">

@@ -21,6 +21,19 @@ hide:
 
 ---
 
+### Desember
+
+**01-12-2026**
+
+*astraJLPT dan donasi lewat Saweria*
+
+- Penambahan
+       - [astraJLPT](https://astra.philiaspace.my.id/), situs latihan dan ujian JLPT buatan komunitas, ditambahkan ke [Proyek Komunitas](proyek.md)
+- Pembaruan
+       - Tautan donasi di [Donate](donate.md), [Panduan](panduan.md), dan beranda sekarang mengarah ke [Saweria](https://saweria.co/philiaspace), menggantikan Trakteer
+
+---
+
 ### November
 
 **25-11-2026**

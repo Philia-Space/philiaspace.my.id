@@ -442,10 +442,10 @@ Kalau ada pertanyaan, tanya saja di server Discord kami.
 
 [Gabung Discord :fontawesome-brands-discord:](join.md){: .md-button }
 
-### Trakteer
-Kalau panduan ini berguna buat perjalanan belajarmu, dukungan lewat Trakteer sangat kami hargai:
+### Saweria
+Kalau panduan ini berguna buat perjalanan belajarmu, dukungan lewat Saweria sangat kami hargai:
 
-[Trakteer Philia Space](https://trakteer.id/philiaanimelist/tip){: .md-button }
+[Saweria Philia Space](https://saweria.co/philiaspace){: .md-button }
 
 ### Kontributor Panduan Asli
 Panduan ini terjemahan dari [Japanese Guide TheMoeWay](https://learnjapanese.moe/guide/) yang ditulis oleh **shoui**.
