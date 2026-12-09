@@ -423,6 +423,8 @@ Ujian Kanken ada di [Ujian & Kerja](ujian.md#tes-jepang-lainnya).
 
 ## Output: Berbicara dan Menulis
 
+Cara melatih bicara, dari menyusun kalimat sampai menyiapkan jawaban siap pakai, ada di [Berbicara Bahasa Jepang](../berbicara.md).
+
 <div class="ps-tabel" style="--kolom: minmax(9rem, 14rem) 7.5rem minmax(0, 1fr)" markdown>
 <div class="ps-tabel-kepala" aria-hidden="true"><span>Sumber</span><span>Platform</span><span>Keterangan</span></div>
 <ul class="ps-baris" markdown>

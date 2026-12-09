@@ -48,7 +48,7 @@ Kamus Jepang-Indonesia format Yomitan lain, v1.0.0 (September 2026). Pembuatnya 
 
 ## Dek Anki Komunitas
 
-Dek buatan anggota Philia Space, dikelompokkan menurut rute belajarmu. Yang diutamakan adalah dek yang masih dirawat **RenRen**, **Raychi**, dan **Jibal**: mereka masih merilis pembaruan dan menjawab laporan bug. Di bawah tiap rute ada beberapa dek dari anggota lain.
+Dek buatan anggota Philia Space, dikelompokkan menurut [rute belajar](rute/index.md): Rute 1 untuk ujian JLPT dan JFT, Rute 2 untuk kerja di Jepang, dan Rute 3 untuk bahasa Jepang sungguhan. Yang diutamakan adalah dek yang masih dirawat **RenRen**, **Raychi**, dan **Jibal**: mereka masih merilis pembaruan dan menjawab laporan bug. Di bawah tiap rute ada beberapa dek dari anggota lain.
 
 Semua dek gratis. File unduhannya ada di post Discord masing-masing, karena tautannya kadang diganti oleh pembuatnya. Tautan Discord hanya bisa dibuka kalau kamu sudah [bergabung ke server](join.md). Kalau file dari Google Drive tidak bisa dibuka di HP, lihat [cara mengunduhnya](#kendala-yang-diketahui).
 
@@ -60,79 +60,11 @@ Semua dek gratis. File unduhannya ada di post Discord masing-masing, karena taut
 
     Data per 16 November 2026.
 
-### Rute 1: Bahasa untuk diri sendiri
+<span id="rute-2-bahasa-untuk-tes-jlpt-jft"></span>
 
-Untuk kamu yang belajar supaya bisa menikmati anime, manga, novel, atau ngobrol dengan orang Jepang. Fokusnya kosakata umum yang paling sering muncul, ditambah kanji. Pilih **satu** dek kosakata dasar saja, lalu lanjut ke [mining](setup.md).
+### Rute 1: Ujian (JLPT, JFT)
 
-<div class="ps-grid ps-grid-2">
-
-  <div class="ps-card">
-    <div>
-      <h4>Kaishi V2 (Immersion Upgrade)</h4>
-      <p class="ps-card-meta"><strong>Jibal</strong> · Aktif · <a href="#kendala-yang-diketahui">Ada kendala</a> · diperbarui 15 Jul 2026 (V2)</p>
-      <p>1.474 kosakata N5–N1. Tiap kartu punya <em>Native Insight</em>, penjelasan kenapa penutur asli memilih kata itu di kalimat contoh. Dek ini yang <a href="../panduan/#24-belajar-kosakata-dengan-anki">disarankan Panduan Bahasa Jepang</a> untuk mulai.</p>
-      <ul class="ps-card-links">
-        <li><a href="https://discord.com/channels/1370274344571240552/1525753475051556954">Buka di Discord</a></li>
-      </ul>
-    </div>
-  </div>
-
-  </div>
-
-  <div class="ps-card">
-    <div>
-      <h4>Kaishi 1.5k Indonesia (RenRen Version)</h4>
-      <p class="ps-card-meta"><strong>RenRen</strong> · Stabil · diperbarui 30 Jun 2026 (Final Fixed)</p>
-      <p>±1.500 kata yang paling sering dipakai, dengan arti bahasa Indonesia.</p>
-      <ul class="ps-card-links">
-        <li><a href="https://discord.com/channels/1370274344571240552/1502926207535284335">Buka di Discord</a></li>
-      </ul>
-    </div>
-  </div>
-
-  </div>
-
-  <div class="ps-card">
-    <div>
-      <h4>Shinsoku Ultimate 3.8k</h4>
-      <p class="ps-card-meta"><strong>RenRen</strong> · Stabil · diperbarui 21 Agu 2026 (perbaikan)</p>
-      <p>3.804 kosakata yang mencakup semua bacaan kun dan on dari 2.136 kanji jōyō, dengan audio.</p>
-      <ul class="ps-card-links">
-        <li><a href="https://discord.com/channels/1370274344571240552/1540034582706131036">Buka di Discord</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="ps-card">
-    <div>
-      <h4>SSS シリーズ (Shoshinsha Series)</h4>
-      <p class="ps-card-meta"><strong>RenRen</strong> · Stabil · diperbarui 1 Jun 2026</p>
-      <p>Seri dek untuk pemula.</p>
-      <ul class="ps-card-links">
-        <li><a href="https://discord.com/channels/1370274344571240552/1478352761082085418">Buka di Discord</a></li>
-        <li><a href="https://ankiweb.net/shared/info/1000574403">Buka di AnkiWeb</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="ps-card">
-    <div>
-      <h4>Philia Tenka 天下 · JPDB 30k</h4>
-      <p class="ps-card-meta"><strong>Philia Space</strong> · Aktif · dirilis 28 Nov 2026</p>
-      <p>22.316 kosakata yang paling sering muncul di anime, drama, novel, dan VN, diurutkan menurut frekuensi JPDB. Ada 19.459 klip anime dan 88.770 kalimat beraudio. Depan kartu berisi kanji dan kalimat asli tanpa furigana, jadi cocok untuk latihan membaca. Ukuran unduhan 2,46 GB, dan ada sebagian kecil kosakata dewasa dari sumber novel dan VN.</p>
-      <ul class="ps-card-links">
-        <li><a href="https://discord.com/channels/1370274344571240552/1576077675196583936">Buka di Discord</a></li>
-      </ul>
-    </div>
-  </div>
-
-</div>
-
-Dek lain: [JLPT All-in-One](https://discord.com/channels/1370274344571240552/1528265707140419624) dan [Kana, Kanji, Radicals Writing Practice](https://discord.com/channels/1370274344571240552/1522169293138038835) dari Soria Moria, [Deck Mina No Nihongo BAB 1-50](https://ankiweb.net/shared/info/67090940) dari Yaaacha.
-
-### Rute 2: Bahasa untuk tes (JLPT, JFT)
-
-Untuk kamu yang sedang mengejar sertifikat. Dek di sini mengikuti buku persiapan atau level JLPT, jadi bisa dipakai berdampingan dengan buku cetaknya.
+Untuk kamu yang sedang mengejar sertifikat. Dek di sini mengikuti buku persiapan atau level JLPT, jadi bisa dipakai berdampingan dengan buku cetaknya. Urutan belajarnya ada di [Rute 1: Ujian JLPT/JFT](rute/ujian.md).
 
 <div class="ps-grid ps-grid-2">
 
@@ -251,10 +183,11 @@ Untuk kamu yang sedang mengejar sertifikat. Dek di sini mengikuti buku persiapan
 </div>
 
 Dek lain: [Multilingual Eggrolls JLPT 10k](https://discord.com/channels/1370274344571240552/1515670605708398713) dari Ardya, yang di rekomendasi Discord disebut pilihan utama untuk JLPT, [Anki Deck Soal JLPT 2010–2025](https://discord.com/channels/1370274344571240552/1519035130243448932) dari Dosen Tipsen, [Deck Bunpou Nihongo no Mori](https://discord.com/channels/1370274344571240552/1431808153774854154) dari Don Hans, [Soumatome N3 (Goi)](https://discord.com/channels/1370274344571240552/1537273268317454366) dari Seith. Tautan unduhan Anki Deck Soal JLPT di thread aslinya sudah mati, jadi pakai [cadangan dari Rぃ](https://drive.google.com/file/d/1KY2Q7-kwWNu0olVXYNJcq3lBf4yCYEAA/view). Soal listening di dek itu tidak bisa dipakai karena audionya tidak lengkap. Untuk melihat level JLPT kata yang kamu temui saat immersion, pasang [JIDict Frequency](#jidict-frequency).
+<span id="rute-3-bahasa-untuk-kerja-magang-tokutei-ginou"></span>
 
-### Rute 3: Bahasa untuk kerja (magang, Tokutei Ginou)
+### Rute 2: Kerja di Jepang (SSW, magang)
 
-Untuk kamu yang menyiapkan program magang (Ginou Jisshu), Tokutei Ginou (SSW), atau kerja kantoran di Jepang. Isinya kosakata bidang kerja dan soal ujian keahlian.
+Untuk kamu yang menyiapkan program magang (Ginou Jisshu), Tokutei Ginou (SSW), atau kerja kantoran di Jepang. Isinya kosakata bidang kerja dan soal ujian keahlian. Urutan belajarnya, termasuk Modul Kaiwa Intensif, ada di [Rute 2: Kerja di Jepang](rute/kerja.md).
 
 <div class="ps-grid ps-grid-2">
 
@@ -294,10 +227,86 @@ Untuk kamu yang menyiapkan program magang (Ginou Jisshu), Tokutei Ginou (SSW), a
 </div>
 
 Dek lain: SSW Kaigo dan SSW Pengolahan Makanan ([Kaigo](https://discord.com/channels/1370274344571240552/1391920424631402546), [PM](https://discord.com/channels/1370274344571240552/1391954713230049421)) dari onizuka eikichi, [SSW Building Cleaning](https://discord.com/channels/1370274344571240552/1560138481165017149) dari Rofiqhere. Alat untuk mencari lembaga pendukung dan mengirim lamaran ada di [Untuk yang Mau Kerja di Jepang](#untuk-yang-mau-kerja-di-jepang).
+### Rute 3: Bahasa Jepang sungguhan
 
-### Rute 4: Bahasa untuk lanjut pendidikan (sekolah, kuliah, riset)
+Untuk kamu yang ingin benar-benar memakai bahasa Jepang: menikmati anime, manga, dan novel, ngobrol, atau sekolah dan riset di Jepang. Dek di bawah dikelompokkan menurut cabang di [Rute 3: Bahasa Jepang Sungguhan](rute/bahasa.md).
 
-Untuk kamu yang mau sekolah, kuliah, atau riset di Jepang. Universitas biasanya meminta JLPT N2 atau N1, jadi mulai dari dek tata bahasa N2–N1 di Rute 2. Bahan di bawah memakai materi sekolah Jepang sebagai patokan.
+<span id="rute-1-bahasa-untuk-diri-sendiri"></span>
+
+#### Cabang Kasual
+
+Untuk kamu yang belajar supaya bisa menikmati anime, manga, novel, atau ngobrol dengan orang Jepang. Fokusnya kosakata umum yang paling sering muncul, ditambah kanji. Pilih **satu** dek kosakata dasar saja, lalu lanjut ke [mining](setup.md).
+
+<div class="ps-grid ps-grid-2">
+
+  <div class="ps-card">
+    <div>
+      <h4>Kaishi V2 (Immersion Upgrade)</h4>
+      <p class="ps-card-meta"><strong>Jibal</strong> · Aktif · <a href="#kendala-yang-diketahui">Ada kendala</a> · diperbarui 15 Jul 2026 (V2)</p>
+      <p>1.474 kosakata N5–N1. Tiap kartu punya <em>Native Insight</em>, penjelasan kenapa penutur asli memilih kata itu di kalimat contoh. Dek ini yang <a href="../panduan/#24-belajar-kosakata-dengan-anki">disarankan Panduan Bahasa Jepang</a> untuk mulai.</p>
+      <ul class="ps-card-links">
+        <li><a href="https://discord.com/channels/1370274344571240552/1525753475051556954">Buka di Discord</a></li>
+      </ul>
+    </div>
+  </div>
+
+  </div>
+
+  <div class="ps-card">
+    <div>
+      <h4>Kaishi 1.5k Indonesia (RenRen Version)</h4>
+      <p class="ps-card-meta"><strong>RenRen</strong> · Stabil · diperbarui 30 Jun 2026 (Final Fixed)</p>
+      <p>±1.500 kata yang paling sering dipakai, dengan arti bahasa Indonesia.</p>
+      <ul class="ps-card-links">
+        <li><a href="https://discord.com/channels/1370274344571240552/1502926207535284335">Buka di Discord</a></li>
+      </ul>
+    </div>
+  </div>
+
+  </div>
+
+  <div class="ps-card">
+    <div>
+      <h4>Shinsoku Ultimate 3.8k</h4>
+      <p class="ps-card-meta"><strong>RenRen</strong> · Stabil · diperbarui 21 Agu 2026 (perbaikan)</p>
+      <p>3.804 kosakata yang mencakup semua bacaan kun dan on dari 2.136 kanji jōyō, dengan audio.</p>
+      <ul class="ps-card-links">
+        <li><a href="https://discord.com/channels/1370274344571240552/1540034582706131036">Buka di Discord</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ps-card">
+    <div>
+      <h4>SSS シリーズ (Shoshinsha Series)</h4>
+      <p class="ps-card-meta"><strong>RenRen</strong> · Stabil · diperbarui 1 Jun 2026</p>
+      <p>Seri dek untuk pemula.</p>
+      <ul class="ps-card-links">
+        <li><a href="https://discord.com/channels/1370274344571240552/1478352761082085418">Buka di Discord</a></li>
+        <li><a href="https://ankiweb.net/shared/info/1000574403">Buka di AnkiWeb</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ps-card">
+    <div>
+      <h4>Philia Tenka 天下 · JPDB 30k</h4>
+      <p class="ps-card-meta"><strong>Philia Space</strong> · Aktif · dirilis 28 Nov 2026</p>
+      <p>22.316 kosakata yang paling sering muncul di anime, drama, novel, dan VN, diurutkan menurut frekuensi JPDB. Ada 19.459 klip anime dan 88.770 kalimat beraudio. Depan kartu berisi kanji dan kalimat asli tanpa furigana, jadi cocok untuk latihan membaca. Ukuran unduhan 2,46 GB, dan ada sebagian kecil kosakata dewasa dari sumber novel dan VN.</p>
+      <ul class="ps-card-links">
+        <li><a href="https://discord.com/channels/1370274344571240552/1576077675196583936">Buka di Discord</a></li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+Dek lain: [JLPT All-in-One](https://discord.com/channels/1370274344571240552/1528265707140419624) dan [Kana, Kanji, Radicals Writing Practice](https://discord.com/channels/1370274344571240552/1522169293138038835) dari Soria Moria, [Deck Mina No Nihongo BAB 1-50](https://ankiweb.net/shared/info/67090940) dari Yaaacha.
+<span id="rute-4-bahasa-untuk-lanjut-pendidikan-sekolah-kuliah-riset"></span>
+
+#### Cabang Akademik
+
+Untuk kamu yang mau sekolah, kuliah, atau riset di Jepang. Universitas biasanya meminta JLPT N2 atau N1, jadi mulai dari dek tata bahasa N2–N1 di [Rute 1](#rute-1-ujian-jlpt-jft). Bahan di bawah memakai materi sekolah Jepang sebagai patokan.
 
 <div class="ps-grid ps-grid-2">
 
@@ -327,7 +336,7 @@ Untuk kamu yang mau sekolah, kuliah, atau riset di Jepang. Universitas biasanya 
     <div>
       <h4>Philia Space Bunpou 日本語の森 Elite V1: N2 · N1</h4>
       <p class="ps-card-meta"><strong>Raychi</strong> · Aktif · diperbarui 12 Nov 2026</p>
-      <p>Tata bahasa N2 dan N1, level yang biasa diminta universitas. Detailnya ada di Rute 2.</p>
+      <p>Tata bahasa N2 dan N1, level yang biasa diminta universitas. Detailnya ada di Rute 1.</p>
       <ul class="ps-card-links">
         <li><a href="https://discord.com/channels/1370274344571240552/1570406384535736320">Buka di Discord</a></li>
       </ul>

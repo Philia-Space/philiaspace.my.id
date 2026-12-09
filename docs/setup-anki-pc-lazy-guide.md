@@ -172,12 +172,11 @@ Template Anki kamu sudah siap. Selanjutnya, siapkan Yomitan:
 
 ??? tip "Dek Anki dari komunitas Philia Space <small>(klik untuk buka)</small>"
 
-    Selain dek mining buatanmu sendiri, anggota Philia Space juga membuat dek siap pakai: kosakata dasar, tata bahasa JLPT, sampai kosakata kerja SSW. Daftarnya ada di [Dek Anki Komunitas](proyek.md#dek-anki-komunitas), dikelompokkan menurut tujuan belajarmu:
+    Selain dek mining buatanmu sendiri, anggota Philia Space juga membuat dek siap pakai: kosakata dasar, tata bahasa JLPT, sampai kosakata kerja SSW. Daftarnya ada di [Dek Anki Komunitas](proyek.md#dek-anki-komunitas), dikelompokkan menurut [rute belajarmu](rute/index.md):
 
-    - [Bahasa untuk diri sendiri](proyek.md#rute-1-bahasa-untuk-diri-sendiri)
-    - [Bahasa untuk tes (JLPT, JFT)](proyek.md#rute-2-bahasa-untuk-tes-jlpt-jft)
-    - [Bahasa untuk kerja (magang, Tokutei Ginou)](proyek.md#rute-3-bahasa-untuk-kerja-magang-tokutei-ginou)
-    - [Bahasa untuk lanjut pendidikan](proyek.md#rute-4-bahasa-untuk-lanjut-pendidikan-sekolah-kuliah-riset)
+    - [Rute 1: Ujian (JLPT, JFT)](proyek.md#rute-1-ujian-jlpt-jft)
+    - [Rute 2: Kerja di Jepang (SSW, magang)](proyek.md#rute-2-kerja-di-jepang-ssw-magang)
+    - [Rute 3: Bahasa Jepang sungguhan](proyek.md#rute-3-bahasa-jepang-sungguhan), dengan cabang kasual dan akademik
 
     Sebelum mengunduh, cek dulu [Kendala yang diketahui](proyek.md#kendala-yang-diketahui). Beberapa dek punya patch atau langkah impor khusus, misalnya kalau kartu tampil kosong di HP.
 

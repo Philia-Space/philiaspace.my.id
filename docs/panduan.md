@@ -11,6 +11,9 @@ description: "Panduan lengkap belajar bahasa Jepang lewat immersion: kana, tata 
 
     Versi asli dan terjemahan ini sama-sama berlisensi [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). Kalau kamu nyaman baca bahasa Inggris, baca [versi aslinya](https://learnjapanese.moe/guide/).
 
+!!! tip "Bagian dari Rute 3"
+    Panduan ini adalah batang [Rute 3: Bahasa Jepang Sungguhan](rute/bahasa.md). Kalau kamu butuh sertifikat JLPT atau JFT-Basic, atau mau kerja di Jepang lewat SSW atau magang, lihat dulu [Pilih Rute Belajar](rute/index.md).
+
 *Mau langsung ke bagian praktik? Lompat ke [2.1 Cara belajar bahasa Jepang](#21-cara-belajar-bahasa-jepang).*
 
 ---
@@ -259,7 +262,7 @@ Untuk membangun kosakata awal dengan cepat, pakai dek kosakata frekuensi tinggi 
 Sebelum mulai, atur dek lewat ikon gir di samping nama dek:
 
 1. Aktifkan penjadwal **FSRS** (*Free Spaced Repetition Scheduler*).
-2. Atur **Desired Retention** ke `0.80` (80%). Angka ini seimbang antara daya ingat dan jumlah ulasan harian.
+2. Biarkan **Desired Retention** di `0.90` (90%), angka bawaan Anki yang juga disarankan TheMoeWay. Kalau ulasan harianmu terasa terlalu berat, kamu boleh menurunkannya ke 85% seperti di gambar di bawah.
 3. Batasi kartu baru di awal **10–15 kartu per hari**. Terlalu banyak kartu baru sekaligus bikin ulasan menumpuk (*review hell*), dan ujung-ujungnya kamu capek sendiri.
 4. Samakan pengaturan tampilan dengan tab di bawah ini:
 
@@ -399,7 +402,7 @@ Targetkan immersion minimal **1 sampai 2 jam per hari**. Sedikit tapi tiap hari 
 
 Banyak orang mengira banyak bicara adalah cara jadi jago bahasa. Sebenarnya tidak begitu. Yang benar-benar bikin kamu berkembang adalah *input*: apa yang kamu dengar dan baca dari penutur asli. Tapi *output* tetap penting dilatih, lewat chat maupun bicara, karena keduanya jalan beriringan. Saat kamu mencoba bicara atau menulis, otak dipaksa memastikan ia benar-benar paham kata-kata yang kamu dengar, dan tanpa sadar kamu mulai mencari kesempatan memakai apa yang kamu temui di immersion.
 
-Output rutin bersama input rutin, itu yang disarankan.
+Output rutin bersama input rutin, itu yang disarankan. Cara melatihnya ada di [Berbicara Bahasa Jepang](berbicara.md).
 
 Berbeda dari banyak metode berbasis immersion lain, panduan ini tidak menganggap menunda output sampai "benar-benar jago" sebagai ide bagus, apalagi dengan alasan "ngomong salah bakal merusak bahasa Jepangmu". Menunda seperti itu bikin kamu kehilangan banyak kesempatan menangkap hal-hal yang bisa langsung kamu pakai, dan menanamkan perfeksionisme yang justru bikin kamu terlalu protektif pada bahasa Jepangmu sendiri.
 
