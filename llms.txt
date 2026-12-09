@@ -6,7 +6,7 @@ Semua halaman berbahasa Indonesia. Panduan setup mencakup PC, Android, dan iOS.
 
 ## Mulai belajar
 
-- [Panduan Ringkas Bahasa Jepang](https://philiaspace.my.id/panduan-ringkas-JP/): langkah singkat dari nol sampai siap immersion
+- [Panduan Ringkas Bahasa Jepang](https://philiaspace.my.id/panduan-ringkas-JP/): langkah singkat dari nol (kana, Anki, dek pertama, tata bahasa, input mudah) lalu memilih rute belajar
 - [Panduan Bahasa Jepang](https://philiaspace.my.id/panduan/): panduan lengkap: kana, tata bahasa dasar, Anki, sampai mining
 - [Rencana 30 Hari Pertama](https://philiaspace.my.id/rutinitas-awal/): jadwal belajar hari demi hari untuk pemula
 - [Belajar Kanji](https://philiaspace.my.id/kanji/): belajar kanji lewat kosakata dan immersion

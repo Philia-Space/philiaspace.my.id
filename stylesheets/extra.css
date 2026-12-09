@@ -1537,3 +1537,24 @@ body:has(.pl-landing) .md-footer { display: none; }
   border-radius: 4px;
   color: var(--md-typeset-a-color);
 }
+
+
+/* Bagan Mermaid (mis. alur rute di rute/index.md): di layar sempit bagan digeser
+   ke samping supaya teksnya tetap terbaca, alih-alih diperkecil sampai mungil. */
+.md-typeset .ps-bagan {
+  overflow-x: auto;
+}
+.md-typeset .ps-bagan .mermaid {
+  min-width: 600px;
+}
+
+/* Kartu pilihan rute (rute/index.md): tiga kartu sejajar dalam satu baris di layar
+   tablet dan PC, bertumpuk di ponsel. Padding lebih kecil supaya teks kartu tidak sempit. */
+@media screen and (min-width: 45em) {
+  .md-typeset .ps-grid-rute {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .md-typeset .ps-grid-rute .ps-card {
+    padding: 1rem;
+  }
+}
