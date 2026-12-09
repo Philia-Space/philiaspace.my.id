@@ -23,6 +23,37 @@ hide:
 
 ### Desember
 
+**09-12-2026**
+
+*Tiga rute belajar*
+
+- Penambahan
+       - Halaman [Pilih Rute Belajar](rute/index.md) membagi panduan menjadi tiga rute menurut tujuanmu, lengkap dengan bagan alur ketiga rute dan perkiraan lama belajar per level untuk 1, 2, dan 4 jam sehari
+       - [Rute 1: Ujian JLPT/JFT](rute/ujian.md) berisi urutan belajar dari cek posisi sampai simulasi ujian, target dek per level, dan batas lulus JLPT
+       - [Rute 2: Kerja di Jepang](rute/kerja.md) menambahkan Modul Kaiwa Intensif 8 minggu untuk latihan bicara situasi kerja setelah lulus N4 atau JFT-Basic 200+
+       - [Cek Lisan Rute 2](rute/cek-lisan.md) berisi rubrik roleplay mingguan berdasarkan daftar Can-do kerja dari Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang, beserta kartu situasi tiap minggu
+       - [Rute 3: Bahasa Jepang Sungguhan](rute/bahasa.md) menjelaskan batang immersion dan cabang Kasual, Lisan, Tulis, Akademik, dan Bisnis
+- Pembaruan
+       - Menu Panduan sekarang dimulai dari Pilih Rute dan ketiga halaman rute
+       - Dek di [Proyek Komunitas](proyek.md) dikelompokkan ulang mengikuti tiga rute: Rute 1 untuk ujian, Rute 2 untuk kerja, dan Rute 3 dengan cabang Kasual dan Akademik. Tautan lama ke Rute 1–4 tetap mengarah ke bagian yang sama
+       - [Panduan Bahasa Jepang](panduan.md) sekarang menyarankan Desired Retention 90%, sama dengan bawaan Anki dan [30 Hari Awal](rutinitas-awal.md)
+       - [Ujian & Kerja](sumber/ujian.md) diberi catatan bahwa situs jlpt.jp tidak bisa dibuka sejak 25 November 2026, pembagian skor baru JFT-Basic sejak Agustus 2026, penghentian sementara SSW bidang restoran, dan program 育成就労 yang menggantikan magang mulai April 2027
+
+*Panduan berbicara*
+
+- Penambahan
+       - Halaman [Berbicara Bahasa Jepang](berbicara.md) berisi cara melatih bicara berdasarkan penelitian dan materi resmi: input dan percakapan sejak awal, menyusun kalimat sendiri, bank jawaban, latihan pelafalan, cara meminta koreksi, target per level, dan saran untuk tiap rute
+- Pembaruan
+       - [Rute 2](rute/kerja.md), [Rute 3](rute/bahasa.md), [Panduan Bahasa Jepang](panduan.md), dan [Bahasa](sumber/bahasa.md) di Sumber Belajar sekarang menautkan ke halaman Berbicara Bahasa Jepang
+
+*Panduan Ringkas ditulis ulang*
+
+- Pembaruan
+       - [Panduan Ringkas Bahasa Jepang](panduan-ringkas-JP.md) ditulis ulang dari nol dan tidak lagi berupa terjemahan LazyGuide: lima langkah awal yang sama untuk semua orang, lalu memilih rute
+       - Belajar kana sekarang memakai aplikasi Memory Hint berbahasa Indonesia dari Japan Foundation, dan sumber tata bahasa dipilih per tujuan: Irodori untuk kerja dan JFT-Basic, Marugoto untuk JLPT, serta Tae Kim, Cure Dolly, atau NHK WORLD untuk immersion
+       - Pengaturan Anki di Panduan Ringkas sekarang memakai Desired Retention 90%, dan perkiraan "Kaishi selesai 2–4 bulan" diganti tabel lama belajar per jumlah kartu baru per hari
+       - Saran memilih tontonan di jpdb tidak lagi memakai angka 4–5/10, karena jpdb sekarang memakai skala 0–100
+
 **01-12-2026**
 
 *astraJLPT dan donasi lewat Saweria*

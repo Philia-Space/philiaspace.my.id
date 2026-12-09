@@ -14,6 +14,11 @@ Ikon: :material-star:{ .ps-star aria-hidden="true" } disarankan · :material-arr
 
 ## JLPT
 
+!!! warning "Situs jlpt.jp tidak bisa dibuka"
+    Sejak 25 November 2026 situs jlpt.jp tidak bisa dibuka ([pemberitahuan Japan Foundation](https://www.jpf.go.jp/e/information/2026/notice_jlpt20261127.html)), termasuk halaman contoh soal resmi di bawah. Selama situsnya belum bisa dibuka, cek jadwal dan pendaftaran di [JLPT Online Indonesia](https://jlptonline.or.id/).
+
+Urutan belajar untuk lulus JLPT ada di [Rute 1: Ujian JLPT/JFT](../rute/ujian.md).
+
 /// tab | Resmi
     new: true
 
@@ -72,7 +77,7 @@ Ikon: :material-star:{ .ps-star aria-hidden="true" } disarankan · :material-arr
 <ul class="ps-baris" markdown>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Modul JLPT/JFT](https://drive.google.com/drive/folders/1mdmEpMVpp2swbKMvDMi2ywBlIOKS00ic)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Folder materi JLPT N4, N3, dan JFT A2.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[日本語のMASTERLIST](https://moduljp.uwu.ai/)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Kumpulan PDF materi bahasa Jepang.</div></li>
-<li markdown><div class="ps-sel ps-sel-utama" markdown="span">Dek Anki JLPT</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Ada di [Proyek Komunitas, Rute 2](../proyek.md#rute-2-bahasa-untuk-tes-jlpt-jft).</div></li>
+<li markdown><div class="ps-sel ps-sel-utama" markdown="span">Dek Anki JLPT</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Ada di [Proyek Komunitas, Rute 1](../proyek.md#rute-1-ujian-jlpt-jft).</div></li>
 </ul>
 </div>
 ///
@@ -82,6 +87,8 @@ Ikon: :material-star:{ .ps-star aria-hidden="true" } disarankan · :material-arr
 ## JFT
 
 JFT-Basic kira-kira setara JLPT N4. Buku acuannya Irodori, jadi mulai dari situ.
+
+Sejak Agustus 2026, hasil JFT-Basic dilaporkan dalam tiga tingkat: A1 (skor 145–174), A2.1 (175–199), dan A2.2 (200–250) ([pengumuman Japan Foundation](https://www.jpf.go.jp/jft-basic/id/notice/)). Syarat SSW tetap skor 200 ke atas, jadi targetkan A2.2.
 
 /// tab | Resmi dan Buku
     new: true
@@ -131,6 +138,12 @@ JFT-Basic kira-kira setara JLPT N4. Buku acuannya Irodori, jadi mulai dari situ.
 
 ## SSW (Tokutei Ginou)
 
+!!! info "Perubahan jalur kerja 2026–2027"
+    - Penerimaan SSW baru di bidang restoran (外食業, *gaishoku*) dihentikan sementara sejak 13 April 2026 karena kuota 50.000 orang hampir terisi. Perpanjangan izin tinggal tetap berjalan, dan waktu pembukaan kembali belum diumumkan ([Imigrasi Jepang](https://www.moj.go.jp/isa/applications/ssw/03_00001.html)). Bidang pengolahan makanan (飲食料品製造業) tidak ikut dihentikan.
+    - Program magang diganti 育成就労 (*ikusei shūrō*) mulai 1 April 2027. Syarat bahasanya A1 sebelum mulai kerja dan A2 untuk pindah ke SSW (i) ([Prefektur Kagawa](https://www.pref.kagawa.lg.jp/rosei/koyo/taisaku/gaikokujin/gaikokujin_seido.html)).
+
+Urutan belajar untuk kerja di Jepang, termasuk latihan bicara, ada di [Rute 2: Kerja di Jepang](../rute/kerja.md).
+
 /// tab | Resmi
     new: true
 
@@ -162,7 +175,7 @@ JFT-Basic kira-kira setara JLPT N4. Buku acuannya Irodori, jadi mulai dari situ.
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Materi pengolahan makanan (飲食料品製造業)](https://drive.google.com/drive/folders/19qs4ax53zYqohHz9aDTkd5PZ7NjstG61)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Dari anggota.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Latihan soal pengolahan makanan 2024](https://drive.google.com/drive/folders/1KoQC5App6FAUC5SzS4AMkIbdkWXXHS77)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Renshuu per bab, ada kunci jawabannya.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Rekaman pembahasan kisi-kisi SSW pengolahan makanan](https://drive.google.com/drive/folders/1R5RG56-L287-MZpnR8mGM59S-E_B9u4o)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Video Zoom dari grup WA Info SSW PM.</div></li>
-<li markdown><div class="ps-sel ps-sel-utama" markdown="span">Dek Anki per bidang</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Perhotelan (宿泊, *shukuhaku*), konstruksi (建設, *kensetsu*), peternakan (畜産農業, *chikusan nōgyō*, bagian dari bidang pertanian), otomotif (自動車整備, *jidōsha seibi*), building cleaning (ビルクリーニング), dan lainnya ada di [Proyek Komunitas, Rute 3](../proyek.md#rute-3-bahasa-untuk-kerja-magang-tokutei-ginou).</div></li>
+<li markdown><div class="ps-sel ps-sel-utama" markdown="span">Dek Anki per bidang</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Perhotelan (宿泊, *shukuhaku*), konstruksi (建設, *kensetsu*), peternakan (畜産農業, *chikusan nōgyō*, bagian dari bidang pertanian), otomotif (自動車整備, *jidōsha seibi*), building cleaning (ビルクリーニング), dan lainnya ada di [Proyek Komunitas, Rute 2](../proyek.md#rute-2-kerja-di-jepang-ssw-magang).</div></li>
 </ul>
 </div>
 ///

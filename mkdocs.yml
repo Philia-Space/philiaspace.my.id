@@ -4,9 +4,15 @@ site_url: https://philiaspace.my.id
 site_author: ryusuke  
 nav:
   - 'Panduan':
+         - 'Pilih Rute': 'rute/index.md'
+         - 'Rute 1: Ujian JLPT/JFT': 'rute/ujian.md'
+         - 'Rute 2: Kerja di Jepang': 'rute/kerja.md'
+         - 'Cek Lisan Rute 2': 'rute/cek-lisan.md'
+         - 'Rute 3: Bahasa Jepang Sungguhan': 'rute/bahasa.md'
          - 'Panduan Bahasa Jepang': 'panduan.md'
          - 'Panduan Ringkas Bahasa Jepang': 'panduan-ringkas-JP.md'
          - '30 Hari Awal': 'rutinitas-awal.md'
+         - 'Berbicara Bahasa Jepang': 'berbicara.md'
     #    - 'speaking.md'
     #    - 'animejp.md'
          - 'Belajar Kanji': 'kanji.md'
@@ -120,7 +126,12 @@ markdown_extensions:
   - pymdownx.tilde
   - pymdownx.details
   - pymdownx.keys
-  - pymdownx.superfences
+  # Blok ```mermaid jadi diagram (bawaan Material, tanpa paket tambahan)
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - md_in_html
   - pymdownx.tabbed:
       alternate_style: true

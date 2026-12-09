@@ -1,105 +1,126 @@
 ---
-description: "Versi singkat panduan belajar bahasa Jepang, langkah demi langkah sampai kamu siap immersion."
+description: "Langkah singkat belajar bahasa Jepang dari nol: kana, Anki, satu dek kosakata, satu sumber tata bahasa, input mudah setiap hari, lalu pilih rute sesuai tujuanmu."
 hide:
   - footer
 ---
-# Panduan Ringkas Belajar Bahasa Jepang
+# Panduan Ringkas Bahasa Jepang
 ---
 
-!!! info "Terjemahan dari LazyGuide"
-    Halaman ini terjemahan bahasa Indonesia dari [Concise Guide to Jumpstart Japanese](https://lazyguidejp.github.io/jp-lazy-guide/conciseGuideToJumpstartJP/) di LazyGuide, ditulis oleh **LazyGuideJP**. Sebagian referensi dan sumber belajar diganti ke versi bahasa Indonesia.
+Di halaman ini ada langkah paling singkat untuk mulai belajar bahasa Jepang dari nol. Langkah 1 sampai 5 berlaku untuk semua orang, dan baru di langkah 6 kamu memilih rute sesuai tujuanmu: ujian, kerja di Jepang, atau bahasa Jepang untuk dipakai sehari-hari.
 
-    Versi aslinya berlisensi [MIT](https://github.com/LazyGuideJP/lazyguidejp.github.io/blob/main/LICENSE), halaman ini berlisensi GPL-3.0 (rinciannya di [lisensi Philia Space](https://github.com/Philia-Space/philiaspace.my.id/blob/main/LICENSE.docs.md)). Kalau kamu nyaman baca bahasa Inggris, baca [versi aslinya](https://lazyguidejp.github.io/jp-lazy-guide/conciseGuideToJumpstartJP/).
-
-- Panduan ini sengaja dibuat sangat singkat, sebagai lawan dari panduan lain yang isinya tembok teks dan tautan ke hal-hal berbayar yang sebenarnya tidak perlu. Untuk pemula, panduan seperti itu malah bikin makin bingung.
-
-- Penulis asli LazyGuide sudah lulus JLPT N2 (2022) saat menulis panduan ini, dan pendapatnya masih sama sampai sekarang.
+Semua angka di sini hanya patokan awal. Kalau kamu butuh waktu lebih lama dari perkiraan, tidak apa-apa, asalkan kamu tetap belajar setiap hari.
 
 ---
 
-## Tips
+## 1. Pelajari hiragana dan katakana
 
-??? tips "5 Tips untuk Pemula <small>(klik di sini)</small>"
-    - **Konsisten dan fokus itu kuncinya.** Tidak ada trik lain yang benar-benar manjur.
+Hampir semua bahan belajar bahasa Jepang ditulis dengan dua jenis huruf ini, jadi keduanya perlu kamu kuasai lebih dulu. Untuk itu, pasang aplikasi [HIRAGANA Memory Hint dan KATAKANA Memory Hint](https://www.jpf.go.jp/j/kansai/clip/kanamemoryhint/) dari Japan Foundation, yang gratis dan tersedia dalam bahasa Indonesia untuk Android maupun iOS. Mulailah dari hiragana, lalu lanjutkan ke katakana.
 
-    - **Jangan bandingkan dirimu dengan orang lain.** Jangan menyerah, dan jangan percaya pada orang yang bilang kamu bisa jago dalam waktu singkat.
+Aplikasi itu mengajarkan tiap huruf lewat gambar pengingat, tetapi tidak mengatur jadwal ulangan. Karena itu, uji dirimu beberapa kali sehari dengan [Kana Quiz](https://kana-quiz.tofugu.com/) atau kuis kana yang lain.
 
-    - **Lakukan saja.** Banyak orang lebih banyak berpikir daripada benar-benar mulai. Kamu tidak akan pernah merasa siap kalau tidak mulai.
-
-    - **Waktu dan jumlah di panduan ini bukan aturan kaku.** Kalau kamu butuh waktu 10 kali lebih lama, atau justru lebih cepat, tidak apa-apa. Angka di sini cuma patokan dasar.
-
-    - **Kamu tidak bodoh, dan tidak terlalu tua.** Kalau kamu bisa belajar bahasa ibumu, kamu juga bisa belajar bahasa lain. Burung beo saja bisa.
+Kamu sudah boleh lanjut ke langkah 2 begitu bisa membaca semua kana tanpa melihat tabel, walaupun bacaanmu masih lambat. Dek kosakata di langkah 3 akan terus melatih bacaan kana itu. Sumber belajar kana yang lain ada di [Sumber Belajar, Kana](sumber/bahasa.md#kana).
 
 ---
 
-## Langkah-Langkah
+## 2. Siapkan Anki
 
-1. Pelajari kana: [Hiragana](https://youtu.be/icK6kVTegDA/) dulu, lalu [Katakana](https://youtu.be/5lC9rhjrHxU?/).
-    - Targetkan **15 kana baru per hari**.
-    - Lewati saja penjelasan panjangnya dan langsung ke bagian mempelajari hurufnya.
-    - Kerjakan [Kana Quiz](https://kana-quiz.tofugu.com/) **setiap kali selesai belajar 5 kana baru**. Beri jeda antarulasan, misalnya 15 menit, 30 menit, 1 jam, lalu 8 jam.
-    - Tahap ini biasanya selesai dalam 2 minggu.
+[Anki](https://apps.ankiweb.net/) adalah aplikasi kartu hafalan yang menjadwalkan tiap kartu untuk diulas tepat sebelum kamu lupa. Cara memasangnya di PC, beserta add-on yang disarankan, sudah dijelaskan di [Setup Anki PC](setup-anki-pc-lazy-guide.md). Setelah Anki terpasang, atur dekmu seperti ini:
 
-2. Unduh [Anki](https://apps.ankiweb.net/) dan [paket add-on Anki dari LazyGuide](https://drive.google.com/drive/folders/1dfmYAp0eg_bhhAkohUISYaS6B6QOBtww?usp=sharing).
-    - Ekstrak arsip add-on itu (password: `lazyguide`), lalu tempel isinya ke folder berikut:
-    === "Windows"
-        Folder di Windows: `C:\Users\NamaUserKamu\AppData\Roaming\Anki2`
-        ![Anki Addons Win](img/addons-directory.png){height=70% width=70%} 
-    === "MacOS"
-        Folder di MacOS: `~/Library/Application Support/Anki2`
+1. Buka `Deck Options` lewat ikon gir di samping nama dek.
+2. Aktifkan **FSRS**, lalu biarkan **Desired Retention** tetap di `0.90`.
+3. Isi **New cards/day** dengan `10`.
 
-        Folder `Library` tersembunyi secara bawaan. Untuk membukanya, klik `Finder` > `Go` > `Go to Folder...` (++cmd+shift+g++), tempel alamat folder di atas, lalu tekan `Enter`.
+Dengan 10 kartu baru per hari, kamu akan mendapat sekitar 100 ulasan per hari setelah beberapa minggu, jadi sisihkan waktu untuk itu.
 
-        ![Finder Go to Folder](img/finder-go-to-folder.jpg){height=50% width=50%}
-
-        ![Anki Addons Mac](img/addons-directory-mac.jpg){height=70% width=70%}
-    - Mulai ulang Anki.
-
-3. Unduh **satu** dek kosakata sesuai tujuanmu, lalu buka berkasnya.
-    - [Kaishi V2](https://discord.com/channels/1370274344571240552/1525753475051556954/1525753475051556954): paling disarankan untuk mulai immersion. Isinya kata-kata yang paling sering dipakai orang Jepang. Kalau baru mulai, kerjakan dek ini dulu.
-    - [Kaishi 1.5k versi RenRen](https://discord.com/channels/1370274344571240552/1502926207535284335/1502926207535284335) atau [Kaishi.1.5k.apkg](https://github.com/donkuri/Kaishi/releases/latest) (versi asli berbahasa Inggris).
-    - Kalau tujuanmu JLPT, pakai [Multilingual Eggrolls JLPT 10k](https://discord.com/channels/1370274344571240552/1515670605708398713/1515670605708398713), atau [Ankidrone Essential V9](https://discord.com/channels/1370274344571240552/1378654438134386718/1529321716105613432) sebagai alternatif.
-    - Mengerjakan dua dek sekaligus juga boleh, misalnya Kaishi dan dek JLPT.
-    - Dek komunitas lain untuk tes, kerja, atau sekolah ada di [Dek Anki Komunitas](proyek.md#dek-anki-komunitas).
-    - Saat mengerjakan dek, cukup pakai dua tombol: `Again` (++1++) kalau kamu tidak tahu jawabannya, dan `Good` (++space++ atau ++3++) kalau tahu. Kamu tidak perlu memikirkan `Hard` (++2++) atau `Easy` (++4++).
-
-4. Buka menu `Deck`, klik ikon gir, lalu salin [pengaturannya](panduan-ringkas-JP.md/#__tabbed_2_1) di bawah.
-    - Klik `Tools` > `Preferences` di bilah menu kiri atas, lalu sesuaikan dengan [pengaturan ini](panduan-ringkas-JP.md/#__tabbed_2_4).
-
-    ??? info "Pengaturan Anki <small>(klik di sini)</small>"
-    
-        === "Pengaturan 1"
-            ![Anki Settings 1](img/anki-settings-1.png){height=300 width=600}
-        === "Pengaturan 2"
-            ![Anki Settings 2](img/anki-settings-2.png){height=300 width=600}
-        === "Pengaturan 3"
-            ![Anki Settings 3](img/anki-settings-3.png){height=300 width=600}
-        === "Pengaturan Preferences Anki"
-            ![Anki Preference Settings](img/anki-preference-settings.png){height=300 width=600}
-
-5. Kerjakan dek kosakata Kaishi. Mulai dengan **10 kartu baru per hari** (maksimal 30, jangan berlebihan), bersamaan dengan panduan tata bahasa di langkah 6.
-    - Kanji sudah termasuk di dek ini. Cara belajarnya: **pelajari kosakata, bukan kanji secara terpisah**.
-
-6. Pilih salah satu panduan tata bahasa: [panduan teks Tae Kim](https://guidetojapanese.org/learn/grammar/basic), [panduan video Cure Dolly](https://www.youtube.com/playlist?list=PLg9uYxuZf8x_A-vcqqyOFZu06WlhnypWj) (cukup 34 video pertama), atau [NHK World](https://www3.nhk.or.jp/nhkworld/lesson/indonesian/learn/list/).
-    - Kuisnya tidak perlu dikerjakan dengan sempurna, **bahkan boleh dilewati**.
-    - Yang penting kamu **menangkap isi materinya**, atau minimal tahu garis besarnya, karena **kamu bakal kembali ke materi itu ratusan kali nanti**.
-    - Sumber belajar tata bahasa lain dalam bahasa Indonesia ada di [daftar sumber belajar di Discord](https://discord.com/channels/1370274344571240552/1394673355910545471/1394673744546369577).
-
-7. Setelah menyelesaikan dek Kaishi dan panduan tata bahasa (teks atau video), kamu bisa mulai **mining** dan **immersion sungguhan**.
-    - Dek Kaishi **biasanya selesai dalam 2–4 bulan**, tergantung usahamu.
-
-8. Saat immersion, cek poin tata bahasa dengan cepat di [DoJG](https://dojglite.github.io/main/) (pemula) dan [Nihongokyoshi](https://nihongokyoshi-net.com/jlpt-grammars/) (menengah ke atas).
-    - **Baca atau tonton hal yang kamu suka**, tapi cukup sampai tingkat kesulitan sedang, sekitar 4–5/10 di [jpdb](https://jpdb.io/). Awalnya bakal berat sekali, tapi jalani saja.
-
-9. Buka [Panduan Lazy Mining](setup.md) untuk menyiapkan alat mining terbaru dengan mudah, untuk semua jenis media.
-    - Mining adalah proses **membuat kartu dari media** yang kamu pakai untuk immersion. Dengan alat di panduan itu, kartu **bisa dibuat cukup dengan sekali klik**.
+Saat mengulas, tekan `Again` kalau kamu lupa dan `Good` kalau kamu ingat. Dua tombol itu sudah cukup. Tombol `Hard` artinya kamu ingat walaupun dengan susah payah, jadi jangan tekan tombol itu untuk kartu yang kamu lupa.
 
 ---
 
-### Penutup
+## 3. Kerjakan satu dek kosakata
 
-- Panduan ini **versi yang sangat disederhanakan**, jadi memang tidak lengkap. Jalani saja sambil belajar. Kalau bingung, tanya di server Discord seputar Japanese immersion.
+Pilih **satu** dek dari tabel di bawah, lalu kerjakan sampai selesai. Berganti dek di tengah jalan hanya akan menambah ulasan tanpa menambah kemajuan.
 
-- **Tidak perlu buku teks yang bertele-tele** dan **tidak perlu langganan**. Jangan juga terjebak bertahun-tahun belajar teori sambil merasa belum siap, karena kamu tidak akan pernah siap kalau tidak mulai immersion.
+| Tujuanmu | Dek |
+|---|---|
+| Belum yakin, atau ingin immersion | Kaishi V2 yang artinya berbahasa Indonesia, dari [Proyek Komunitas, Cabang Kasual](proyek.md#cabang-kasual). Ada juga [Kaishi 1.5k](https://github.com/donkuri/Kaishi/releases/latest), versi asli yang artinya berbahasa Inggris |
+| JLPT, JFT-Basic, atau kerja di Jepang | Dek JLPT yang dibagi per level, dari [Proyek Komunitas, Rute 1](proyek.md#rute-1-ujian-jlpt-jft). Mulailah dari subdek N5, lalu N4 |
 
-- Versi yang lebih lengkap ada di [Panduan Bahasa Jepang](panduan.md).
+Di dek ini kanji kamu pelajari lewat kata yang memakainya. Kalau ingin mendalami kanji secara terpisah, buka [Belajar Kanji](kanji.md).
+
+Lama waktu untuk menyelesaikan dek berisi 1.500 kata kira-kira seperti ini:
+
+| Kartu baru per hari | Ulasan per hari | Dek selesai dalam |
+|---|---|---|
+| 10 | ±100 | ±150 hari (5 bulan) |
+| 15 | ±150 | ±100 hari (3 bulan lebih) |
+| 20 | ±200 | ±75 hari (2,5 bulan) |
+
+---
+
+## 4. Pelajari tata bahasa dari satu sumber
+
+Kerjakan langkah ini bersamaan dengan dek kosakata. Pilih satu sumber yang sesuai dengan tujuanmu:
+
+| Tujuanmu | Sumber tata bahasa |
+|---|---|
+| Kerja di Jepang atau JFT-Basic | Buku [Irodori](https://sites.google.com/view/jf-irodori/halaman-pemelajar) edisi bahasa Indonesia (Starter, Elementary 1, dan Elementary 2) bersama [kursus online IRODORI](https://www.irodori-online.jpf.go.jp/). Keduanya gratis |
+| JLPT | Kursus online Marugoto berbahasa Indonesia di [JF e-Learning Minato](https://minato-jf.jp/) untuk level A1 sampai A2. Pendaftarannya dibuka pada periode tertentu, jadi cek dulu tanggalnya. Setelah itu, lanjutkan ke tata bahasa per level di [Rute 1](rute/ujian.md) |
+| Immersion | [Tae Kim's Guide](https://guidetojapanese.org/learn/grammar/basic) dalam bentuk teks atau [video Cure Dolly](https://www.youtube.com/playlist?list=PLg9uYxuZf8x_A-vcqqyOFZu06WlhnypWj), keduanya berbahasa Inggris. Kalau ingin yang berbahasa Indonesia, pakai [pelajaran NHK WORLD](https://www3.nhk.or.jp/nhkworld/lesson/indonesian/learn/list/) |
+
+Irodori sampai Elementary 2 kira-kira setara N4, tetapi buku itu tidak melatih bentuk soal JLPT. Kalau tujuanmu JLPT, latihan soalnya ada di Rute 1.
+
+Sumber mana pun yang kamu pilih, cukup pelajari satu bab, tangkap garis besarnya, lalu lanjutkan ke bab berikutnya tanpa perlu menghafal. Pola yang sama akan muncul lagi di dek dan di bahan input, dan saat itulah penjelasannya perlu kamu buka kembali. Untuk mengecek satu pola dengan cepat, pakai [DoJG lite](https://dojglite.github.io/main/) yang berbahasa Inggris untuk pemula, atau [Nihongo NET](https://nihongokyoshi-net.com/jlpt-grammars/) yang berbahasa Jepang dan disusun per level JLPT. Sumber lainnya ada di [Sumber Belajar, Tata Bahasa](sumber/bahasa.md#tata-bahasa).
+
+---
+
+## 5. Dengar dan baca setiap hari
+
+Mulailah sejak minggu pertama, walaupun hanya lima belas menit sehari. Di awal, pakai bahan untuk pemula: audio Irodori atau Marugoto, pelajaran NHK WORLD, dan berita sederhana di [NHK News Web Easy](https://news.web.nhk/news/easy/). Setelah kamu mengenal beberapa ratus kata, tambahkan konten asli yang kamu sukai, baik tontonan maupun bacaan.
+
+Untuk memilih anime, buka [daftar tingkat kesulitan jpdb](https://jpdb.io/anime-difficulty-list), urutkan dari yang paling mudah, lalu coba judul dari bagian atas daftar itu lebih dulu. Supaya arti kata bisa kamu cek langsung di layar, pasang [Yomitan](setup-yomitan-pc-lazy-guide.md).
+
+Kamu akan tetap sering membuka kamus, bahkan setelah dek pertama selesai. Hal itu wajar, sebab dua ribu kata yang paling sering dipakai baru mencakup sekitar 80–85% kata dalam teks tertulis.
+
+Latihan bicara juga sudah boleh kamu mulai sekarang, dan caranya ada di [Berbicara Bahasa Jepang](berbicara.md).
+
+Setelah dek pertama selesai, kamu bisa membuat kartu sendiri dari kata baru yang kamu temui saat immersion. Proses ini disebut *mining*, dan alatnya dapat kamu siapkan lewat [panduan setup mining](setup.md).
+
+---
+
+## 6. Pilih rute
+
+| Rute | Untuk kamu yang | Target | Halaman |
+|---|---|---|---|
+| 1. Ujian | Butuh sertifikat JLPT atau JFT-Basic | Lulus level yang kamu incar | [Rute 1](rute/ujian.md) |
+| 2. Kerja di Jepang | Ingin berangkat lewat SSW, magang, atau 育成就労 | JFT-Basic A1 untuk masuk 育成就労, yang menggantikan magang mulai April 2027. Untuk SSW (i), JFT-Basic A2.2 atau JLPT N4. Setelah itu, ikuti Modul Kaiwa 8 minggu | [Rute 2](rute/kerja.md) |
+| 3. Bahasa Jepang sungguhan | Ingin menikmati konten Jepang, bergaul, atau bekerja dengan bahasa Jepang tanpa mengejar ujian | Bisa memahami konten asli, lalu lanjut ke cabang Kasual, Lisan, Tulis, Akademik, atau Bisnis | [Rute 3](rute/bahasa.md) |
+
+Kalau masih bingung, baca [Pilih Rute Belajar](rute/index.md). Rutenya juga boleh kamu ganti kapan saja, karena langkah 1 sampai 5 sama untuk ketiganya.
+
+---
+
+## Kalau macet
+
+| Masalah | Yang bisa kamu lakukan |
+|---|---|
+| Ulasan menumpuk | Hentikan kartu baru sampai ulasan harianmu kembali normal. Kalau masih terasa berat, turunkan Desired Retention ke `0.85` |
+| Bolos beberapa hari | Cicil ulasan yang tertunda, dan jangan menambah kartu baru sampai semuanya habis |
+| Tata bahasa terasa membingungkan | Lanjutkan dek dan input-mu, karena banyak pola yang awalnya membingungkan menjadi jelas setelah sering kamu temui |
+| Bosan | Ganti tontonan atau bacaanmu dengan yang lebih kamu sukai, sementara dek kosakatanya tetap dilanjutkan |
+| Punya pertanyaan | Tanyakan di [Discord Philia Space](join.md) |
+
+---
+
+## Selanjutnya
+
+- [30 Hari Awal](rutinitas-awal.md) berisi jadwal harian untuk bulan pertama.
+- [Panduan Bahasa Jepang](panduan.md) menjelaskan tiap langkah dengan lebih rinci, beserta alasannya.
+
+??? note "Dasar angka dan saran di halaman ini <small>(klik di sini)</small>"
+    - **Desired Retention `0.90`** adalah angka bawaan Anki, dan [manual Anki](https://docs.ankiweb.net/deck-options.html) menyebutnya seimbang antara daya ingat dan banyaknya ulasan. [Setup Anki PC](setup-anki-pc-lazy-guide.md) memakai `0.85`, angka yang juga wajar kalau kamu ingin ulasan yang lebih ringan.
+    - **Dua tombol penilaian** sudah cukup menurut [FAQ FSRS di dokumentasi Anki](https://docs.ankiweb.net/faqs/frequently-asked-questions-about-fsrs), karena FSRS tetap bekerja baik kalau kamu hanya memakai `Again` dan `Good`. Menekan `Hard` untuk kartu yang lupa justru membuat jarak ulasannya terlalu jauh.
+    - **Sekitar 100 ulasan per hari** berasal dari patokan kasar di manual Anki, yaitu sekitar 10 ulasan per hari untuk tiap kartu baru per hari.
+    - **Lama menyelesaikan dek** dihitung dari jumlah kartu dibagi jumlah kartu baru per hari.
+    - **Cakupan 2.000 kata** diambil dari [tulisan Rothville yang merujuk penelitian Matsushita](https://jalt-publications.org/content/index.php/jer/article/download/1221/118/8198). Untuk membaca dengan nyaman, cakupan yang dibutuhkan sekitar 95–98%.
+    - **Irodori** disarankan Japan Foundation untuk persiapan JFT-Basic ([Tips Belajar JFT-Basic](https://www.jpf.go.jp/jft-basic/id/support/index.html)). Sampai Elementary 2, levelnya kira-kira setara N4, tetapi buku itu tidak dirancang untuk soal JLPT ([FAQ Irodori](https://www.irodori.jpf.go.jp/en/faq.html)).
+    - **Level JFT-Basic untuk kerja** mengikuti [FAQ JFT-Basic](https://www.jpf.go.jp/jft-basic/id/faq/).
