@@ -72,6 +72,16 @@ Sekarang kamu bisa membaca light novel di Android.
 
 ??? info "Android Yomitan Local Audio <small>(klik di sini)</small>"
 
+    !!! tip "Tidak mau setup Local Audio? Pakai Audio Online Philia Space"
+        Pengurus komunitas Philia Space menyediakan server audio online berisi audio NHK 2016, Shinmeikai 8, dan Forvo. Tidak perlu mengunduh apa pun, tapi butuh internet setiap kali audio diputar.
+
+        Buka `Yomitan settings` > `Audio` > `Configure audio playback sources...` > `Add` > `Custom URL (JSON)`, lalu tempel URL di bawah dan taruh di urutan paling atas.
+
+        ```
+        https://audio.philiaspace.my.id/?term={term}&reading={reading}
+        ```
+
+
     **Syarat:**
 
     - Kamu sudah mengikuti [PC Yomitan Local Audio](setup-yomitan-pc-lazy-guide.md/#info-1-yomitan-local-audio)

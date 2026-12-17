@@ -313,6 +313,16 @@ Tanpa audio lokal, audio pengucapan diambil dari internet. Dengan audio lokal, a
 
 Hoshi Reader akan menambahkan sumber audio `Local` dan memakainya lebih dulu dibanding sumber lain.
 
+!!! tip "Tidak mau setup Local Audio? Pakai Audio Online Philia Space"
+    Pengurus komunitas Philia Space menyediakan server audio online berisi audio NHK 2016, Shinmeikai 8, dan Forvo. Tidak perlu mengunduh apa pun, tapi butuh internet setiap kali audio diputar.
+
+    Buka `Settings` > `Advanced` > `Audio`. Di bagian `Add Source`, isi `Name` dengan `Philia Space`, tempel URL di bawah ke kolom `URL`, lalu tekan `+`.
+
+    ```
+    https://audio.philiaspace.my.id/?term={term}&reading={reading}
+    ```
+
+
 ---
 
 ## **Audiobook (Sasayaki)**

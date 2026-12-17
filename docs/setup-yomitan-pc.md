@@ -66,6 +66,16 @@ Setelah diunduh, buka file tersebut untuk mengimpornya ke Anki.
 </details>
 
 
+!!! tip "Tidak mau setup Local Audio? Pakai Audio Online Philia Space"
+    Pengurus komunitas Philia Space menyediakan server audio online berisi audio NHK 2016, Shinmeikai 8, dan Forvo. Tidak perlu mengunduh apa pun, tapi butuh internet setiap kali audio diputar.
+
+    Buka `Yomitan settings` > `Audio` > `Configure audio playback sources...` > `Add` > `Custom URL (JSON)`, lalu tempel URL di bawah dan taruh di urutan paling atas.
+
+    ```
+    https://audio.philiaspace.my.id/?term={term}&reading={reading}
+    ```
+
+
 Pengaturan ini bisa dipakai untuk Anki versi PC (Windows, MacOS, Linux).
 Unduh audionya dengan qBittorrent.
 Klik ikon rantai (di bawah menu `File` di pojok kiri atas), lalu masukkan tautan ini:

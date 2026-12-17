@@ -237,13 +237,21 @@ Hoshi Reader bisa memutar audiobook sambil menandai kalimat yang sedang dibacaka
     | [Versi ringan](https://drive.google.com/drive/folders/1bDu2rAOmnGQEbtjG4VBj5LJoKjkxGPEX?usp=drive_link) | Sekitar 2 GB | Memori terbatas tapi tetap ingin audio offline. Impor dengan cara yang sama seperti versi besar |
     | Online | Tidak perlu diunduh | Memori hampir penuh. Butuh internet setiap kali audio diputar |
 
-    URL untuk sumber audio online:
+    URL untuk sumber audio online. Pilih salah satu, atau pasang keduanya sebagai cadangan:
 
-    ```
-    https://audio.juranumunit.workers.dev/?term={term}&reading={reading}&sources=nhk16,shinmeikai8,jpod,tts1,tts2
-    ```
+    - Audio Online Philia Space, dari pengurus komunitas Philia Space:
 
-    Salin URL itu dan tambahkan sebagai sumber audio custom di pengaturan audio aplikasimu. Biarkan `{term}` dan `{reading}` apa adanya, karena aplikasi akan menggantinya dengan kata yang sedang dicari.
+        ```
+        https://audio.philiaspace.my.id/?term={term}&reading={reading}
+        ```
+
+    - juranumunit:
+
+        ```
+        https://audio.juranumunit.workers.dev/?term={term}&reading={reading}&sources=nhk16,shinmeikai8,jpod,tts1,tts2
+        ```
+
+    Salin URL itu dan tambahkan sebagai sumber audio custom di pengaturan audio aplikasimu. Di Hoshi Reader, letaknya di `Settings` > `Advanced` > `Word audio`. Biarkan `{term}` dan `{reading}` apa adanya, karena aplikasi akan menggantinya dengan kata yang sedang dicari.
 
 ---
 

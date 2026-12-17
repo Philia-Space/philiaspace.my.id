@@ -250,6 +250,16 @@ Di bawah ini ada beberapa rekomendasi yang bisa kamu pilih. Kamu bisa mencampurn
 
 Ukuran dan tampilan popup kamus bisa diatur di `More` > `Settings` > `Popup dictionary`.
 
+!!! tip "Audio pengucapan: Audio Online Philia Space"
+    Pengurus komunitas Philia Space menyediakan server audio online berisi audio NHK 2016, Shinmeikai 8, dan Forvo. Tidak perlu mengunduh apa pun, tapi butuh internet setiap kali audio diputar.
+
+    Buka `More` > `Settings` > `Dictionaries and audio`, tambahkan sumber audio baru, lalu tempel URL di bawah.
+
+    ```
+    https://audio.philiaspace.my.id/?term={term}&reading={reading}
+    ```
+
+
 ---
 
 ## **Kartu Anki**

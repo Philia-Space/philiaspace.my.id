@@ -23,6 +23,15 @@ hide:
 
 ### Desember
 
+**17-12-2026**
+
+*Sumber audio online untuk Yomitan*
+
+- Penambahan
+       - [Sumber Belajar](sumber/software.md#yomitan-dan-kamus): Audio Online Philia Space, sumber audio Yomitan buatan pengurus komunitas yang bisa dipakai tanpa Local Audio
+- Pembaruan
+       - Cara memasang Audio Online Philia Space ditambahkan di [Setup Yomitan PC](setup-yomitan-pc-lazy-guide.md#info-1-yomitan-local-audio), [Setup Yomitan Android](setup-yomitan-android-lazy-guide.md#info-1-android-yomitan-local-audio), [Setup Yomitan & Anki](setup-yomitan-pc.md), [Setup LN Android](setup-LN-android-lazy-guide.md), [Manatan](Setup-Manatan.md), [Chimahon](Setup-Chimahon.md), [Hoshi Reader Android](Setup-Hoshi-Reader.md#info-4-pilihan-sumber-audio), dan [Hoshi Reader iOS](Setup-Hoshi-Reader-iOS.md#audio-lokal)
+
 **09-12-2026**
 
 *Tiga rute belajar*
