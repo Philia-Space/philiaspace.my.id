@@ -117,6 +117,16 @@ Setup Yomitan di PC sudah selesai! Mau lanjut ke panduan Setup Mining Anime?
 
 ??? info "Yomitan Local Audio <small>(klik di sini)</small>"
 
+    !!! tip "Tidak mau setup Local Audio? Pakai Audio Online Philia Space"
+        Pengurus komunitas Philia Space menyediakan server audio online berisi audio NHK 2016, Shinmeikai 8, dan Forvo. Tidak perlu mengunduh apa pun, tapi butuh internet setiap kali audio diputar.
+
+        Buka `Yomitan settings` > `Audio` > `Configure audio playback sources...` > `Add` > `Custom URL (JSON)`, lalu tempel URL di bawah dan taruh di urutan paling atas.
+
+        ```
+        https://audio.philiaspace.my.id/?term={term}&reading={reading}
+        ```
+
+
     - Cek [sumber aslinya](https://github.com/yomidevs/local-audio-yomichan) untuk info dan pembaruan terbaru
     - Prosesnya bisa makan waktu sekitar satu jam dan butuh Anki versi 2.1.50+
     - Versi Android [juga ada](https://github.com/KamWithK/AnkiconnectAndroid#additional-instructions-local-audio), tapi setup di PC ini tetap wajib karena audionya perlu dibuat dulu di PC

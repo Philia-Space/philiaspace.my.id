@@ -488,6 +488,16 @@ Kolom kiri mengatur cara mencari kata dan isi hasilnya, kolom kanan mengatur tam
 | Auto-play word audio | Audio kata langsung diputar saat popup muncul |
 | Installed Dictionaries | Daftar kamus yang dipasang. Urutan di sini menentukan urutan hasil di popup |
 
+!!! tip "Audio pengucapan lebih lengkap: Audio Online Philia Space"
+    Pengurus komunitas Philia Space menyediakan server audio online berisi audio NHK 2016, Shinmeikai 8, dan Forvo. Tidak perlu mengunduh apa pun, tapi butuh internet setiap kali audio diputar.
+
+    Buka bagian `Word audio` > `Audio Sources`, tambahkan sumber baru, lalu tempel URL di bawah.
+
+    ```
+    https://audio.philiaspace.my.id/?term={term}&reading={reading}
+    ```
+
+
 ---
 
 ---
