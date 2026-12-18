@@ -23,6 +23,11 @@ hide:
 
 ### Desember
 
+**19-12-2026**
+
+- Penambahan
+       - [Ujian & Kerja](sumber/ujian.md#ssw-tokutei-ginou): modul SSW building cleaning dari anggota, di tab Materi
+
 **17-12-2026**
 
 *Sumber audio online untuk Yomitan*
