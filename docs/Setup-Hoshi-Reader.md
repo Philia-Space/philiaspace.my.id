@@ -40,6 +40,7 @@ description: "Baca light novel dan buku EPUB di Android dengan kamus popup, lalu
 4. Unduh kamus format Yomitan (`.zip`) ke HP. Kamus yang sama dengan panduan lain bisa langsung dipakai
     - Kamus JP-ID
         - [JIDict](https://github.com/philiaspaceai/JIDict-yomitan#pemasangan)
+        - [Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id#pasang-di-yomitan)
         - [RH Dict](https://discord.com/channels/1370274344571240552/1544821080148025484/1544821080148025484) (di Discord Philia Space)
     - Kamus JP-EN bisa diunduh langsung dari dalam Hoshi Reader (lihat [Kamus](#kamus))
 5. Siapkan file EPUB light novel di HP

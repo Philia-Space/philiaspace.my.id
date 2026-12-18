@@ -31,6 +31,7 @@ description: "Fushi di Windows: baca novel dan manga, nonton video, dan main gal
 3. Unduh kamus. Fushi bisa memakai kamus format Yomitan (`.zip`), jadi kamus yang sama dengan panduan lain bisa langsung dipakai. Detailnya ada di bagian [Kamus](#kamus)
     - Kamus JP-ID
         - [JIDict](https://github.com/philiaspaceai/JIDict-yomitan#pemasangan)
+        - [Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id#pasang-di-yomitan)
         - [RH Dict](https://discord.com/channels/1370274344571240552/1544821080148025484/1544821080148025484) (di Discord Philia Space)
     - Kamus JP-EN: JMdict, JMnedict, dan Jitendex bisa diunduh langsung dari dalam Fushi, jadi tidak perlu diunduh dulu
 

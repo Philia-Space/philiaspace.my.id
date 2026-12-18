@@ -27,6 +27,10 @@ hide:
 
 - Penambahan
        - [Ujian & Kerja](sumber/ujian.md#ssw-tokutei-ginou): modul SSW building cleaning dari anggota, di tab Materi
+       - [Jitendex JP-ID](proyek.md#jitendex-jp-id), kamus Jepang-Indonesia untuk Yomitan dengan 432.643 entri, ditambahkan ke [Proyek Komunitas](proyek.md) dan daftar kamus di [Sumber Belajar](sumber/software.md#yomitan-dan-kamus)
+       - Dek Philia Eggrolls, 10.622 kosakata JLPT N5–N1 dengan arti bahasa Indonesia dan klip anime, ditambahkan ke Rute 1 di [Proyek Komunitas](proyek.md#rute-1-ujian-jlpt-jft)
+- Pembaruan
+       - Jitendex JP-ID ditambahkan ke daftar kamus Jepang-Indonesia di [Manatan](Setup-Manatan.md), [Fushi](Setup-Fushi.md), [Chimahon](Setup-Chimahon.md), [Hoshi Reader Android](Setup-Hoshi-Reader.md), dan [Hoshi Reader iOS](Setup-Hoshi-Reader-iOS.md)
 
 **17-12-2026**
 
