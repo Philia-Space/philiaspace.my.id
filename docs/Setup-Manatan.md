@@ -36,6 +36,7 @@ Langkah-langkah persiapan sebelum menjalankan Manatan:
 3. Unduh kamus. Panduan memilih kamus ada di bagian [Kamus](#kamus)
 	- Kamus JP-ID
 		- [JIDict](https://github.com/philiaspaceai/JIDict-yomitan#pemasangan)
+		- [Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id#pasang-di-yomitan)
 		- [RH Dict](https://discord.com/channels/1370274344571240552/1544821080148025484/1544821080148025484) (di Discord Philia Space)
 	- Kamus JP-EN dan monolingual JP
 		- [JMdict dan JMnedict](https://github.com/yomidevs/jmdict-yomitan?tab=readme-ov-file#jmdict-for-yomitan). Pilih `JMdict_english.zip` dan `JMnedict.zip`.

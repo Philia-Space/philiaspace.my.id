@@ -31,6 +31,7 @@ description: "Baca light novel dan buku EPUB di iPhone dengan kamus popup, lalu 
 3. Unduh kamus format Yomitan (`.zip`) ke iPhone, misalnya ke aplikasi `Files`
     - Kamus JP-ID
         - [JIDict](https://github.com/philiaspaceai/JIDict-yomitan#pemasangan)
+        - [Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id#pasang-di-yomitan)
         - [RH Dict](https://discord.com/channels/1370274344571240552/1544821080148025484/1544821080148025484) (di Discord Philia Space)
     - Kamus JP-EN bisa diunduh langsung dari dalam Hoshi Reader (lihat [Kamus](#kamus))
 4. Siapkan file EPUB light novel di iPhone

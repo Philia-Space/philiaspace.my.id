@@ -7,6 +7,7 @@ description: "Kamus JIDict, dek Anki komunitas menurut tujuan belajar, dan alat 
 Kamus, dek Anki, dan alat gratis buatan komunitas Philia Space. Sebagian besar untuk belajar bahasa Jepang, sebagian lagi untuk yang mau kerja di Jepang.
 
 - [JIDict](#proyek-utama-jidict): kamus Jepang-Indonesia untuk Yomitan
+- [Jitendex JP-ID](#jitendex-jp-id): kamus Jepang-Indonesia untuk Yomitan dengan 432.643 entri, hasil lokalisasi Jitendex
 - [Dek Anki Komunitas](#dek-anki-komunitas): dek yang dirawat anggota, dikelompokkan menurut tujuan belajarmu
 - [Alat Belajar Lainnya](#alat-belajar-lainnya): aplikasi web yang jalan langsung di browser
 
@@ -27,6 +28,31 @@ Belum pasang Yomitan? Ikuti [Setup Yomitan PC](setup-yomitan-pc-lazy-guide.md) a
 <div class="ps-actions" markdown="span">
 [Repo & Pemasangan JIDict-yomitan](https://github.com/philiaspaceai/JIDict-yomitan#pemasangan){ .md-button .md-button--primary }
 [JIDict Web (kamus offline di browser)](https://jidict.vercel.app/){ .md-button }
+</div>
+
+### Jitendex JP-ID
+
+**Kamus Jepang-Indonesia untuk Yomitan, hasil lokalisasi Jitendex.** Berisi 432.643 entri dan dirilis 18 Desember 2026. Arti tiap entri disusun ulang dari empat kamus monolingual Jepang, bukan diterjemahkan mentah dari bahasa Inggris. Contoh kalimatnya dari Tatoeba, diterjemahkan langsung dari bahasa Jepang. Susunan entrinya (kelompok arti, contoh, rujukan silang, catatan) mengikuti Jitendex JP-EN. Bisa dipasang berdampingan dengan JIDict. Lisensi CC BY-SA 4.0.
+
+**Cara pasang singkat:**
+
+1. Buka pengaturan Yomitan → **Dictionaries** → **Import**.
+2. Impor dari URL berikut. Cara ini disarankan pembuatnya supaya pembaruan otomatis bisa dipakai:
+
+    ```
+    https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip
+    ```
+
+    Bisa juga unduh ZIP-nya (±72 MB) lewat tombol di bawah, lalu impor filenya.
+
+3. Kalau ada rilis baru, klik **Check for Updates** di halaman yang sama.
+
+Jitendex JP-ID juga bisa dipakai di aplikasi yang menerima kamus format Yomitan, seperti Hoshi Reader, Fushi, Chimahon, dan Manatan. Kalau menemukan arti yang salah, laporkan di channel kotak-laporan-kamus di Discord.
+
+<div class="ps-actions" markdown="span">
+[Unduh Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip){ .md-button .md-button--primary }
+[Repo & panduan Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id){ .md-button }
+[Post di Discord](https://discord.com/channels/1370274344571240552/1582938674620932186){ .md-button }
 </div>
 
 ### JIDict Frequency
@@ -99,6 +125,18 @@ Untuk kamu yang sedang mengejar sertifikat. Dek di sini mengikuti buku persiapan
       <ul class="ps-card-links">
         <li><a href="https://discord.com/channels/1370274344571240552/1377248289178652753/1570408046021054565">Buka di Discord</a></li>
         <li class="ps-card-links-inline">Post per level: <a href="https://discord.com/channels/1370274344571240552/1570405798129963130">N3</a> · <a href="https://discord.com/channels/1370274344571240552/1570406384535736320">N2</a> · <a href="https://discord.com/channels/1370274344571240552/1570406945355997329">N1</a> · <a href="https://ankiweb.net/shared/info/1748118658">N3 di AnkiWeb</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ps-card">
+    <div>
+      <h4>Philia Eggrolls · JLPT N5–N1</h4>
+      <p class="ps-card-meta"><strong>Raychi</strong> · Aktif · dirilis 2 Des 2026</p>
+      <p>10.622 kosakata JLPT (N5 807, N4 757, N3 1.820, N2 3.208, N1 4.030), dibuat ulang dari dek Eggrolls JLPT10k untuk pelajar Indonesia. Kartunya berisi arti bahasa Indonesia beserta nuansanya, klip anime di banyak kartu, audio kata dan kalimat contoh, bedah kanji, serta sinonim dan antonim. Level N3–N1 dibagi lagi menurut seberapa sering katanya muncul, jadi kamu bisa mulai dari yang paling sering. Ada empat tema kartu dan mode gelap. Ukuran unduhan 1,2 GB.</p>
+      <ul class="ps-card-links">
+        <li><a href="https://discord.com/channels/1370274344571240552/1577521315110322357">Buka di Discord</a></li>
+        <li><a href="https://drive.google.com/drive/folders/1cFl0lIUb-XWeCwetoRHFyvGqeejPYGRu">Unduh di Google Drive</a></li>
       </ul>
     </div>
   </div>
