@@ -343,12 +343,7 @@ Jangan memaksakan diri ke materi edukatif anak-anak kalau kamu tidak menikmatiny
 Supaya tidak terus-terusan berhenti buka kamus saat membaca teks digital, pasang ekstensi peramban **Yomitan**:
 
 - **[Panduan Lengkap Pemasangan Yomitan PC](setup-yomitan-pc-lazy-guide.md)**
-- Kamus web: **[JIDict](https://jidict.vercel.app/){: target="_blank" }** (Jepang-Indonesia, bisa dipakai offline)
-
-JIDict bisa dipasang sebagai aplikasi di HP, dan setelah itu jalan tanpa internet:
-
-- **iOS:** buka di Safari, ketuk tombol **Bagikan** (kotak dengan panah ke atas), lalu pilih **Tambah ke Layar Utama**.
-- **Android:** buka di Chrome, ketuk menu **⋮** di pojok kanan atas, lalu pilih **Instal aplikasi** (di beberapa versi tertulis **Tambahkan ke layar utama**).
+- Kamus web: **[kamusjepang.id](https://kamusjepang.id/){: target="_blank" }** (Jepang-Indonesia, bisa dicari pakai kanji, kana, atau romaji)
 
 ### Pemilihan materi
 Pilih media yang bikin kamu semangat: anime, drama, novel ringan (*light novel*), manga digital, novel visual (*visual novel*), atau YouTuber Jepang.
