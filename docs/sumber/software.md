@@ -354,7 +354,7 @@ Untuk mencari kata dari aplikasi apa pun, misalnya visual novel atau texthooker.
 <div class="ps-tabel" style="--kolom: minmax(9rem, 16rem) minmax(0, 1fr)" markdown>
 <div class="ps-tabel-kepala" aria-hidden="true"><span>Situs</span><span>Keterangan</span></div>
 <ul class="ps-baris" markdown>
-<li markdown><div class="ps-sel ps-sel-utama" markdown="span">:material-star:{ .ps-star title="Paling sering direkomendasikan" role="img" aria-label="Paling sering direkomendasikan" } [JIDict Web](https://jidict.vercel.app/)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Kamus Jepang-Indonesia buatan komunitas Philia Space. Bisa dipakai langsung di browser, juga bisa dipasang di HP dan dipakai offline.</div></li>
+<li markdown><div class="ps-sel ps-sel-utama" markdown="span">:material-star:{ .ps-star title="Paling sering direkomendasikan" role="img" aria-label="Paling sering direkomendasikan" } [kamusjepang.id](https://kamusjepang.id/)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Kamus Jepang-Indonesia buatan komunitas Philia Space, datanya dari [Jitendex JP-ID](../proyek.md#jitendex-jp-id). Kata bisa dicari pakai kanji, kana, romaji, atau bentuk konjugasinya, lengkap dengan contoh kalimat, pitch accent, dan level JLPT.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">:material-star:{ .ps-star title="Paling sering direkomendasikan" role="img" aria-label="Paling sering direkomendasikan" } [Jisho](https://jisho.org/)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Kamus Jepang-Inggris paling populer. Pakai ini kalau masih pemula.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Weblio EJJE](https://ejje.weblio.jp/)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Kamus Jepang-Inggris untuk orang Jepang. Berguna untuk frasa panjang yang tidak ada di Jisho.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Eijirou on the WEB](https://eow.alc.co.jp/)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Keterangan: </span>Kamus Jepang-Inggris dengan banyak contoh kalimat.</div></li>
@@ -372,7 +372,6 @@ Untuk mencari kata dari aplikasi apa pun, misalnya visual novel atau texthooker.
 <div class="ps-tabel" style="--kolom: minmax(9rem, 14rem) 7.5rem minmax(0, 1fr)" markdown>
 <div class="ps-tabel-kepala" aria-hidden="true"><span>Software</span><span>Platform</span><span>Keterangan</span></div>
 <ul class="ps-baris" markdown>
-<li markdown><div class="ps-sel ps-sel-utama" markdown="span">:material-star:{ .ps-star title="Paling sering direkomendasikan" role="img" aria-label="Paling sering direkomendasikan" } [JIDict Web](https://jidict.vercel.app/)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Platform: </span>:simple-android:{ title="Android" role="img" aria-label="Android" } :simple-ios:{ title="iOS / iPadOS" role="img" aria-label="iOS / iPadOS" } :material-web:{ title="Web, jalan di semua perangkat" role="img" aria-label="Web, jalan di semua perangkat" }</div><div class="ps-sel ps-sel-3" markdown="span"><span class="ps-label">Keterangan: </span>Kamus Jepang-Indonesia yang bisa dipasang di HP lewat browser, lalu dipakai offline. Cara pasangnya ada di bawah tabel.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Akebi](https://play.google.com/store/apps/details?id=com.craxic.akebifree)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Platform: </span>:simple-android:{ title="Android" role="img" aria-label="Android" }</div><div class="ps-sel ps-sel-3" markdown="span"><span class="ps-label">Keterangan: </span>Kamus Jepang-Inggris dengan koreksi otomatis dan integrasi AnkiDroid.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Takoboto](https://play.google.com/store/apps/details?id=jp.takoboto)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Platform: </span>:simple-android:{ title="Android" role="img" aria-label="Android" }</div><div class="ps-sel ps-sel-3" markdown="span"><span class="ps-label">Keterangan: </span>Kamus Jepang-Inggris berbasis JMdict.</div></li>
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[Rin's Dictionary](https://github.com/kamui-fin/rin)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Platform: </span>:simple-android:{ title="Android" role="img" aria-label="Android" }</div><div class="ps-sel ps-sel-3" markdown="span"><span class="ps-label">Keterangan: </span>Kamus popup untuk Android.</div></li>
@@ -383,23 +382,6 @@ Untuk mencari kata dari aplikasi apa pun, misalnya visual novel atau texthooker.
 <li markdown><div class="ps-sel ps-sel-utama" markdown="span">[DaKanji](https://github.com/CaptainDario/DaKanji)</div><div class="ps-sel ps-sel-2" markdown="span"><span class="ps-label">Platform: </span>:simple-linux:{ title="Linux" role="img" aria-label="Linux" } :material-microsoft-windows:{ title="Windows" role="img" aria-label="Windows" } :simple-apple:{ title="macOS" role="img" aria-label="macOS" } :simple-android:{ title="Android" role="img" aria-label="Android" } :simple-ios:{ title="iOS / iPadOS" role="img" aria-label="iOS / iPadOS" }</div><div class="ps-sel ps-sel-3" markdown="span"><span class="ps-label">Keterangan: </span>Kamus offline lintas platform, bisa mengenali kanji dari tulisan tangan.</div></li>
 </ul>
 </div>
-
-??? info "Cara memasang JIDict Web di HP <small>(klik di sini)</small>"
-    Aplikasinya belum ada di Play Store dan App Store, jadi pasang lewat browser.
-
-    **Android**
-
-    1. Buka [jidict.vercel.app](https://jidict.vercel.app/) di Chrome.
-    2. Tekan tombol `︙` di kanan atas.
-    3. Gulir sedikit ke bawah, lalu tekan tombol install (`Install app` atau `Add to Home screen`).
-
-    **iOS**
-
-    1. Buka [jidict.vercel.app](https://jidict.vercel.app/) di Safari.
-    2. Tekan tombol opsi (garis tiga) di bawah layar.
-    3. Tekan `Bagikan`.
-    4. Gulir menu ke bawah.
-    5. Tekan `Tambah ke Layar Utama`.
 ///
 
 /// tab | Berkas Kamus

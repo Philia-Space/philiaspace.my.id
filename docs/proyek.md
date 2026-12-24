@@ -7,7 +7,7 @@ description: "Kamus JIDict, dek Anki komunitas menurut tujuan belajar, dan alat 
 Kamus, dek Anki, dan alat gratis buatan komunitas Philia Space. Sebagian besar untuk belajar bahasa Jepang, sebagian lagi untuk yang mau kerja di Jepang.
 
 - [JIDict](#proyek-utama-jidict): kamus Jepang-Indonesia untuk Yomitan
-- [Jitendex JP-ID](#jitendex-jp-id): kamus Jepang-Indonesia untuk Yomitan dengan 432.643 entri, hasil lokalisasi Jitendex
+- [Jitendex JP-ID](#jitendex-jp-id): kamus Jepang-Indonesia untuk Yomitan dengan 432.643 entri, hasil lokalisasi Jitendex. Versi webnya ada di [kamusjepang.id](https://kamusjepang.id/)
 - [Dek Anki Komunitas](#dek-anki-komunitas): dek yang dirawat anggota, dikelompokkan menurut tujuan belajarmu
 - [Alat Belajar Lainnya](#alat-belajar-lainnya): aplikasi web yang jalan langsung di browser
 
@@ -27,7 +27,6 @@ Belum pasang Yomitan? Ikuti [Setup Yomitan PC](setup-yomitan-pc-lazy-guide.md) a
 
 <div class="ps-actions" markdown="span">
 [Repo & Pemasangan JIDict-yomitan](https://github.com/philiaspaceai/JIDict-yomitan#pemasangan){ .md-button .md-button--primary }
-[JIDict Web (kamus offline di browser)](https://jidict.vercel.app/){ .md-button }
 </div>
 
 ### Jitendex JP-ID
@@ -49,8 +48,11 @@ Belum pasang Yomitan? Ikuti [Setup Yomitan PC](setup-yomitan-pc-lazy-guide.md) a
 
 Jitendex JP-ID juga bisa dipakai di aplikasi yang menerima kamus format Yomitan, seperti Hoshi Reader, Fushi, Chimahon, dan Manatan. Kalau menemukan arti yang salah, laporkan di channel kotak-laporan-kamus di Discord.
 
+Kamus ini juga punya versi web di [kamusjepang.id](https://kamusjepang.id/), jadi kamu bisa mencari kata lewat browser tanpa memasang Yomitan. Kata bisa dicari pakai kanji, kana, romaji, atau bentuk konjugasinya. Hasilnya dilengkapi contoh kalimat, pitch accent, dan level JLPT.
+
 <div class="ps-actions" markdown="span">
 [Unduh Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip){ .md-button .md-button--primary }
+[Buka kamusjepang.id](https://kamusjepang.id/){ .md-button }
 [Repo & panduan Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id){ .md-button }
 [Post di Discord](https://discord.com/channels/1370274344571240552/1582938674620932186){ .md-button }
 </div>

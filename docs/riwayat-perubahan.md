@@ -23,6 +23,14 @@ hide:
 
 ### Desember
 
+**24-12-2026**
+
+*JIDict Web ditutup, diganti kamusjepang.id*
+
+- Pembaruan
+       - Tautan JIDict Web di [Panduan Bahasa Jepang](panduan.md), [Proyek Komunitas](proyek.md#jitendex-jp-id), dan [Sumber Belajar](sumber/software.md#yomitan-dan-kamus) diganti ke [kamusjepang.id](https://kamusjepang.id/), kamus web Jepang-Indonesia yang datanya dari Jitendex JP-ID
+       - Cara memasang JIDict Web di HP dihapus dari [Panduan Bahasa Jepang](panduan.md) dan [Sumber Belajar](sumber/software.md#yomitan-dan-kamus) karena situsnya sudah tidak ada
+
 **19-12-2026**
 
 - Penambahan
